@@ -1,8 +1,10 @@
 # 웹프로그래밍 활용 기말과제
 
-기존 개인 포트폴리오를 React 함수형 컴포넌트로 구성했습니다. 홈, 개발자 소개, 프로젝트가 각각 `#home`, `#about`, `#projects` 주소에서 표시됩니다. 프로젝트 화면에는 전체·AI·게임 필터가 있습니다.
+개인 포트폴리오를 React 함수형 컴포넌트로 구성했습니다. 홈, 개발자 소개, 프로젝트가 각각 `#home`, `#about`, `#projects` 주소에서 표시됩니다. 프로젝트 화면에서 분야별 필터와 이름·기술 검색을 함께 쓸 수 있습니다.
 
 `npm ci` 후 `npm start`로 실행합니다. 제작용 빌드는 `npm run build`로 만듭니다. 소스는 `src/term-project/`에 있으며, [기말과제 보고서](docs/Web_Term_Project_2601110276.pdf)에 실행 화면과 구현 내용을 정리했습니다.
+
+현재 사이트는 [Vercel](https://kangseok-portfolio.vercel.app/)에서 확인할 수 있습니다. 공개 프로젝트 설명, 기술, 저장소 링크는 `src/term-project/projects.js`에 있습니다. 홈의 작업대 이미지는 AI로 생성한 일러스트입니다.
 
 ## Getting Started with Create React App
 
